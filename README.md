@@ -1,43 +1,31 @@
-<div align="center">
-  <a href="https://www.linkedin.com/in/kleber-da-silva-pires-0b7176378/?originalSubdomain=br" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  </a>
-</div>
+# Olá, sou Kleber da Silva Pires 👋
 
-###
+**Estudante de Desenvolvimento de Sistemas no IFSP | Jovem Aprendiz na Ânima Educação**
 
-<h1 align="center">👨🏾‍🏫Kleber Silva</h1>
+Construo projetos de software para resolver problemas do dia a dia. Tenho interesse em desenvolvimento web, dados, automação e suporte a plataformas digitais.
 
-###
+Na Ânima Educação, atuo no time de Design de Aprendizagem, apoiando o atendimento de chamados, a resolução de problemas em plataformas educacionais e as rotinas operacionais com Excel e sistemas internos.
 
-<h3 align="left">hey there 👋</h3>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kleber-da-silva-pires-0b7176378/)
 
-###
+## Projetos em destaque
 
-<p align="left">Olá! Meu nome é Kleber. Atualmente estou ingressando no 2º ano do curso de Desenvolvimento de Sistemas integrado ao Ensino Médio no IFSP. Hoje trabalho na Ânima Educação como jovem aprendiz na área de DE. Durante o meu primeiro ano, desenvolvi habilidades nas linguagens de programação HTML, CSS, C e Python. Também adquiri conhecimento no pacote Office e Bootstrap.</p>
+| Projeto | O que desenvolvi | Tecnologias |
+| --- | --- | --- |
+| [**EcoTree**](https://github.com/kleber288/EcoTree) | Aplicação web de finanças pessoais e sustentabilidade, com gamificação, autenticação, transações e metas. | React, FastAPI, Python, PostgreSQL, SQLite |
+| [**Mercado Fácil**](https://github.com/kleber288/Projeto_Sistema_Supermercado) | Sistema de supermercado didático com gestão de estoque, carrinho, autenticação, exportação para Excel e testes. | Python, Flask, SQLite, Jinja2, pytest |
+| [**IFSP2026**](https://github.com/kleber288/IFSP2026) | Exercícios e atividades de desenvolvimento web da minha formação técnica. | HTML, CSS, JavaScript |
 
-###
+## Tecnologias e ferramentas
 
-<h3 align="left">🛠 Language and tools</h3>
+- **Linguagens:** Python, JavaScript, C, HTML e CSS.
+- **Desenvolvimento web:** React, Flask, FastAPI, Vite e Bootstrap.
+- **Bancos de dados:** SQL, SQLite e PostgreSQL.
+- **Práticas de desenvolvimento:** Git, GitHub, APIs REST, arquitetura MVC e testes automatizados.
+- **Ferramentas de produtividade:** Excel e sistemas corporativos.
 
-###
+## Formação
 
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40" alt="c logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="40" alt="bootstrap logo"  />
-</div>
+Ensino Médio integrado ao Técnico em Desenvolvimento de Sistemas — Instituto Federal de São Paulo (IFSP), com conclusão prevista para dezembro de 2028.
 
-###
-
-<div>
-  <img style="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=header&reversal=false&fontSize=70&fontColor=FFFFFF&fontAlign=50&fontAlignY=50&stroke=-&descSize=20&descAlign=50&descAlignY=50&theme=gruvbox_light"  />
-</div>
-
-###
+**Vamos conversar:** [LinkedIn](https://www.linkedin.com/in/kleber-da-silva-pires-0b7176378/) · [Todos os repositórios](https://github.com/kleber288?tab=repositories)
